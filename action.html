@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtTorg - Painting Auctions & Gallery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="acution.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="contact-info">
+                        <span><i class="fas fa-phone-alt"></i> 01775020264</span>
+                        <span><i class="fas fa-envelope"></i> contact@rTisan-Aesthetic.com</span>
+                        <span><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</span>
+                    </div>
+                    <div class="top-right">
+                        <a href="#" class="track-order"><i class="fas fa-truck"></i> Track Order</a>
+                        <div class="language-selector">
+                            <select>
+                                <option value="en">English</option>
+                                <option value="es">Bangla</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="logo-text">
+                            <h1>ArTisan-Aesthetic</h1>
+                            <p class="tagline">Premium Art Gallery & Auctions</p>
+                        </div>
+                    </div>
+
+                    <div class="search-container">
+                        <div class="search-box">
+                            <form id="searchForm">
+                                <input type="text" placeholder="Search paintings, artists, styles...">
+                                <select class="category-select">
+                                    <option value="all">All Categories</option>
+                                    <option value="oil">Oil Paintings</option>
+                                    <option value="acrylic">Acrylic</option>
+                                    <option value="watercolor">Watercolor</option>
+                                    <option value="abstract">Abstract</option>
+                                </select>
+                                <button type="submit" class="search-btn">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="header-actions">
+                        <div class="action-item">
+                            <a href="#" class="action-link">
+                                <i class="fas fa-user"></i>
+                                <span class="action-text">Account</span>
+                            </a>
+                        </div>
+                        <div class="action-item">
+                            <a href="#" class="action-link">
+                                <i class="fas fa-heart"></i>
+                                <span class="action-text">Wishlist</span>
+                                <span class="badge">5</span>
+                            </a>
+                        </div>
+                        <div class="action-item">
+                            <a href="#" class="action-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="action-text">Cart</span>
+                                <span class="badge">3</span>
+                            </a>
+                        </div>
+                        <div class="action-item auction-highlight">
+                            <a href="#live-auctions" class="action-link">
+                                <i class="fas fa-gavel"></i>
+                                <span class="action-text">Auctions</span>
+                                <span class="live-badge">Live</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <div class="container">
+                <ul class="nav-menu">
+                    <li><a href="#" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li class="dropdown">
+                        <a href="#"><i class="fas fa-th"></i> Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#"><i class="fas fa-paint-brush"></i> Oil Paintings</a>
+                            <a href="#"><i class="fas fa-water"></i> Watercolor</a>
+                            <a href="#"><i class="fas fa-brush"></i> Acrylic</a>
+                            <a href="#"><i class="fas fa-shapes"></i> Abstract</a>
+                    
+                            <a href="#"><i class="fas fa-portrait"></i> Portrait</a>
+                        </div>
+                    </li>
+                    <li><a href="#live-auctions"><i class="fas fa-gavel"></i> Live Auctions</a></li>
+                    <li><a href="#"><i class="fas fa-users"></i> Artists</a></li>
+                    <li><a href="#buy-now"><i class="fas fa-store"></i> Buy Now</a></li>
+                    <li><a href="#about-us"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="#"><i class="fas fa-headset"></i> Support</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Slider -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Discover Masterpieces That Speak To Your Soul</h1>
+                <p class="hero-subtitle">Exclusive collection of premium paintings from world-renowned artists and emerging talents. Curated with passion for true art connoisseurs.</p>
+                <div class="hero-cta">
+                    <a href="#live-auctions" class="btn btn-primary">Explore Live Auctions</a>
+                    <a href="#buy-now" class="btn btn-secondary">Shop Curated Collection</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5,000+</span>
+                        <span class="stat-label">Premium Artworks</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">200+</span>
+                        <span class="stat-label">Featured Artists</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Countries Served</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Categories -->
+    <section class="quick-categories">
+        <div class="container">
+            <h2 class="section-title">Browse Art by Category</h2>
+            <div class="categories-grid">
+                <a href="#" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Oil Paintings</h3>
+                    <p>Timeless classics & contemporary masterpieces</p>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Watercolor</h3>
+                    <p>Delicate expressions & fluid emotions</p>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-brush"></i>
+                    </div>
+                    <h3>Acrylic</h3>
+                    <p>Modern vibrancy & bold statements</p>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-shapes"></i>
+                    </div>
+                    <h3>Abstract</h3>
+                    <p>Contemporary expressions & modern art forms</p>
+                </a>
+        
+                <a href="#" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-portrait"></i>
+                    </div>
+                    <h3>Portrait</h3>
+                    <p>Character studies & emotional depth</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Auctions Section -->
+    <section id="live-auctions" class="live-auctions">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-gavel"></i> Live Auctions
+                    <span class="live-indicator">
+                        <span class="pulse"></span> LIVE NOW
+                    </span>
+                </h2>
+                <a href="#" class="view-all">View All Auctions <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="auctions-countdown">
+                <h3>Time Left on Featured Auctions:</h3>
+                <div class="countdown-timer">
+                    <div class="time-unit">
+                        <span id="days">02</span>
+                        <small>Days</small>
+                    </div>
+                    <div class="time-unit">
+                        <span id="hours">14</span>
+                        <small>Hours</small>
+                    </div>
+                    <div class="time-unit">
+                        <span id="minutes">38</span>
+                        <small>Minutes</small>
+                    </div>
+                    <div class="time-unit">
+                        <span id="seconds">52</span>
+                        <small>Seconds</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="auctions-grid" id="auctionsContainer">
+                <!-- Auctions will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Now Section -->
+    <section id="buy-now" class="buy-now">
+        <div class="container">
+            <h2 class="section-title">Buy Now Collection</h2>
+            <p class="section-subtitle">Curated selection of exquisite paintings available for immediate purchase</p>
+            <div class="paintings-grid" id="buyNowContainer">
+                <!-- Buy Now paintings will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Experience Seamless Art Acquisition</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Browse & Discover</h3>
+                    <p>Explore our curated collection of premium artworks from global artists</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>Bid or Buy Instantly</h3>
+                    <p>Participate in live auctions or purchase directly from our collection</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Secure Transaction</h3>
+                    <p>Complete your purchase with our encrypted payment gateway</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Global Delivery</h3>
+                    <p>Receive insured worldwide shipping with professional packaging</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about-us" class="about-us">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About ArTisan-Aesthetic</h2>
+                    <div class="about-description">
+                        <p>Founded in 2010, ArTisan-Aesthetic has emerged as the premier digital destination for art connoisseurs, collectors, and enthusiasts worldwide. We bridge the gap between extraordinary artistic talent and discerning art lovers.</p>
+                        
+                        <h3>Our Mission</h3>
+                        <p>To democratize art ownership by creating an accessible platform where exceptional artists can showcase their work to a global audience, while providing collectors with authenticated, premium artworks.</p>
+                        
+                       
+                        </div>
+                        
+                        
+                    </div>
+                </div>
+                >
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+   
+                    
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-palette"></i>
+                        <h3>ArTisan-Aesthetic</h3>
+                    </div>
+                    <p>The online art gallery and auction platform connecting artists with collectors since 2010.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Discover Art</h4>
+                    <ul>
+                        <li><a href="#live-auctions">Live Auctions</a></li>
+                        <li><a href="#buy-now">Buy Now Collection</a></li>
+                        <li><a href="#">Featured Artists</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>For Artists</h4>
+                    <ul>
+                        <li><a href="#">Submit Your Work</a></li>
+                        <li><a href="#">Artist Benefits</a></li>
+                        <li><a href="#">Commission Rates</a></li>
+                        <li><a href="#">Exhibition Opportunities</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support & Services</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Art Authentication</a></li>
+                        <li><a href="#">Shipping & Handling</a></li>
+                    
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Information</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Art Avenue, Dhaka, Bangladesh</li>
+                        <li><i class="fas fa-phone"></i> 01775020264</li>
+                        <li><i class="fas fa-envelope"></i> support@artisan-aesthetic.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM EST</li>
+                    </ul>
+                   
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="payment-methods">
+                    <span>Secure Payment Methods:</span>
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+        
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2023 ArTisan-Aesthetic Art Gallery. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="#">Cookie Policy</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auction Modal -->
+    <div id="auctionModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Auction Details</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="modal-left">
+                    <div class="painting-image">
+                        <img id="modalImage" src="" alt="Painting">
+                        <div class="image-actions">
+                            <button class="image-action-btn"><i class="fas fa-expand"></i></button>
+                            <button class="image-action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="image-action-btn"><i class="fas fa-share-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="painting-details">
+                        <h3>Artwork Details</h3>
+                        <div class="detail-item">
+                            <span class="detail-label">Artist:</span>
+                            <span id="modalArtist" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Year:</span>
+                            <span id="modalYear" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Medium:</span>
+                            <span id="modalMedium" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Dimensions:</span>
+                            <span id="modalDimensions" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Style:</span>
+                            <span id="modalStyle" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Condition:</span>
+                            <span id="modalCondition" class="detail-value">Excellent</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Authentication:</span>
+                            <span id="modalCertificate" class="detail-value">Certificate of Authenticity Included</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-right">
+                    <div class="auction-status">
+                        <div class="status-header">
+                            <h3>Auction Status: <span class="status-live">LIVE</span></h3>
+                            <div class="timer" id="modalTimer">
+                                <i class="fas fa-clock"></i> <span>02:14:38</span>
+                            </div>
+                        </div>
+                        
+                        <div class="current-bid-section">
+                            <div class="current-bid">
+                                <span class="bid-label">Current Bid:</span>
+                                <span class="bid-amount" id="modalCurrentBid">$1,250</span>
+                            </div>
+                            <div class="bid-info">
+                                <span class="starting-bid">Starting Price: <span id="modalStartingBid">$800</span></span>
+                                <span class="bid-count"><i class="fas fa-gavel"></i> <span id="modalBidCount">24</span> bids</span>
+                            </div>
+                        </div>
+                        
+                        <div class="place-bid-section">
+                            <h4>Place Your Bid</h4>
+                            <div class="bid-input-group">
+                                <span class="currency">$</span>
+                                <input type="number" id="bidAmount" min="0" step="50" placeholder="Enter bid amount">
+                                <button id="placeBidBtn" class="bid-btn">Place Bid</button>
+                            </div>
+                            <div class="bid-buttons">
+                                <button class="quick-bid" data-amount="50">+ $50</button>
+                                <button class="quick-bid" data-amount="100">+ $100</button>
+                                <button class="quick-bid" data-amount="250">+ $250</button>
+                                <button class="quick-bid" data-amount="500">+ $500</button>
+                            </div>
+                            <p class="minimum-bid">Minimum bid increment: $50</p>
+                        </div>
+                        
+                        <div class="bid-history">
+                            <h4>Recent Bid Activity</h4>
+                            <div class="history-list" id="bidHistoryList">
+                                <!-- Bid history will be loaded here -->
+                            </div>
+                        </div>
+                        
+                        <div class="auction-actions">
+                            <button class="action-btn watch-btn">
+                                <i class="far fa-eye"></i> Watch Auction
+                            </button>
+                            <button class="action-btn share-btn">
+                                <i class="fas fa-share-alt"></i> Share
+                            </button>
+                            <button class="action-btn question-btn">
+                                <i class="far fa-question-circle"></i> Ask Question
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div id="quickViewModal" class="modal quick-view">
+        <div class="modal-content">
+            <span class="close-quick-view">&times;</span>
+            <div id="quickViewContent"></div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="spinner">
+            <i class="fas fa-palette"></i>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="auction.js"></script>
+</body>
+</html>
